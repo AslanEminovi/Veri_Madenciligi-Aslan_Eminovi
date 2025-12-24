@@ -256,17 +256,3 @@ Bu proje eğitim amaçlı hazırlanmıştır.
 İstanbul Ticaret Üniversitesi Bilgisayar Mühendisliği  
 Öğrenci No: 200032310
 
----
-
-## Yapay Zekâ Kullanım Beyanı
-
-Bu projede yapay zekâ araçları aşağıdaki amaçlarla sınırlı ve kontrollü biçimde kullanılmıştır:
-- Yazım dili düzeltme ve ifade iyileştirme
-- Kod sentaks hatalarının giderilmesi
-- Dokümantasyon formatının düzenlenmesi
-
-Veri setinin oluşturulması, deneysel sonuçların üretilmesi ve yorumlanması süreçlerinde doğrudan yapay zekâ çıktıları kullanılmamıştır.
-
----
-
-*Not: Bu proje BIL 460 Veri Madenciliği dersi kapsamında akademik bir çalışmadır.*
